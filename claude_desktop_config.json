@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "mde": {
+      "command": "python",
+      "args": [
+        "%USERPROFILE%\\Documents\\MDE_MCP\\bridge_mcp_graph.py",
+        "--mde-server",
+        "http://127.0.0.1:8082/"
+      ]
+    }
+  }
+}
